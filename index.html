@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Harishbabu Throvagunta — OpenText Exstream Developer</title>
+<meta name="description" content="Portfolio of Harishbabu Throvagunta — OpenText Exstream Developer & Tester specializing in Customer Communications Management (CCM), AWS migration, Java and SQL." />
+<meta property="og:title" content="Harishbabu Throvagunta — OpenText Exstream Developer" />
+<meta property="og:description" content="OpenText Exstream Developer & Tester | CCM | AWS Migration | Java & SQL" />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%231F3864'/><text x='50' y='68' font-size='56' font-family='Arial' fill='white' text-anchor='middle' font-weight='700'>H</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#1F3864;
+    --navy-2:#2E4D7B;
+    --ink:#1A2233;
+    --muted:#5B6573;
+    --line:#E3E8EF;
+    --bg:#FFFFFF;
+    --bg-soft:#F5F7FA;
+    --accent:#2F8F9D;     /* muted teal */
+    --accent-soft:#E6F2F3;
+    --radius:12px;
+    --maxw:1080px;
+    --font:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:10px}
+  h1,h2,h3{color:var(--ink);line-height:1.2;font-weight:700}
+  section{padding:72px 0;border-top:1px solid var(--line)}
+  section h2{font-size:28px;margin-bottom:8px}
+  .lead{color:var(--muted);max-width:62ch}
+
+  /* NAV */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-weight:700;color:var(--navy);font-size:18px;letter-spacing:-.01em}
+  .brand span{color:var(--accent)}
+  nav.links{display:flex;gap:26px}
+  nav.links a{font-size:14px;color:var(--muted);font-weight:500;transition:color .2s}
+  nav.links a:hover{color:var(--navy)}
+  .nav-toggle{display:none;background:none;border:0;cursor:pointer;font-size:24px;color:var(--navy)}
+
+  /* HERO */
+  .hero{padding:96px 0 80px;background:linear-gradient(180deg,var(--bg-soft),var(--bg))}
+  .hero .name{font-size:clamp(32px,6vw,52px);letter-spacing:-.02em;color:var(--navy)}
+  .hero .role{margin-top:14px;font-size:clamp(15px,2.4vw,18px);color:var(--navy-2);font-weight:600}
+  .hero .pitch{margin-top:18px;font-size:17px;color:var(--muted);max-width:60ch}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:8px;font-weight:600;font-size:15px;transition:transform .15s,box-shadow .2s,background .2s;border:1px solid transparent}
+  .btn-primary{background:var(--navy);color:#fff}
+  .btn-primary:hover{background:var(--navy-2);transform:translateY(-1px)}
+  .btn-ghost{background:#fff;color:var(--navy);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--navy);transform:translateY(-1px)}
+  .social{display:flex;gap:16px;margin-top:28px}
+  .social a{font-size:14px;color:var(--muted);font-weight:500;display:inline-flex;align-items:center;gap:6px}
+  .social a:hover{color:var(--accent)}
+
+  /* CARDS / GRID */
+  .grid{display:grid;gap:18px}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .card:hover{border-color:#cdd6e2}
+  .highlight-list{list-style:none;display:grid;gap:14px;margin-top:26px}
+  .highlight-list li{display:flex;gap:14px;align-items:flex-start}
+  .check{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;margin-top:3px}
+
+  /* EXPERIENCE */
+  .exp{margin-top:26px;border-left:2px solid var(--line);padding-left:26px;position:relative}
+  .exp::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--navy);border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
+  .exp .top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;align-items:baseline}
+  .exp h3{font-size:18px}
+  .exp .dates{color:var(--muted);font-size:14px;font-weight:500;white-space:nowrap}
+  .exp .client{color:var(--accent);font-weight:600;font-size:14px;margin:4px 0 12px}
+  .exp ul{margin:0 0 0 18px;color:var(--ink)}
+  .exp ul li{margin-bottom:8px}
+
+  /* SKILLS */
+  .skill-group{margin-top:18px}
+  .skill-group h3{font-size:15px;color:var(--navy);margin-bottom:8px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{background:var(--bg-soft);border:1px solid var(--line);color:var(--ink);font-size:13px;font-weight:500;padding:6px 12px;border-radius:999px}
+
+  /* PROJECTS */
+  .proj h3{font-size:17px;margin-bottom:4px}
+  .proj .when{color:var(--muted);font-size:13px;font-weight:500;margin-bottom:10px}
+  .proj ul{margin-left:18px;color:var(--muted)}
+  .proj ul li{margin-bottom:6px}
+
+  /* EDUCATION */
+  .edu-item{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;padding:16px 0;border-bottom:1px solid var(--line)}
+  .edu-item:last-child{border-bottom:0}
+  .edu-item h3{font-size:16px}
+  .edu-item .meta{color:var(--muted);font-size:14px;margin-top:4px;width:100%}
+  .edu-item .yr{color:var(--muted);font-size:14px;font-weight:500;white-space:nowrap}
+
+  /* CONTACT */
+  .contact-box{background:var(--navy);color:#fff;border-radius:16px;padding:44px;text-align:center}
+  .contact-box h2{color:#fff;font-size:26px;margin-bottom:10px}
+  .contact-box p{color:#cfd8e6;max-width:48ch;margin:0 auto 24px}
+  .contact-box .btn-primary{background:#fff;color:var(--navy)}
+  .contact-box .btn-primary:hover{background:#eef2f7}
+  .contact-links{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin-top:22px;font-size:14px}
+  .contact-links a{color:#cfd8e6;font-weight:500}
+  .contact-links a:hover{color:#fff}
+
+  footer{padding:30px 0;text-align:center;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+
+  /* reveal animation */
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+  @media (max-width:760px){
+    nav.links{position:fixed;inset:64px 0 auto 0;background:#fff;flex-direction:column;gap:0;padding:8px 24px 16px;border-bottom:1px solid var(--line);display:none}
+    nav.links.open{display:flex}
+    nav.links a{padding:12px 0;border-bottom:1px solid var(--line)}
+    .nav-toggle{display:block}
+    .grid-2{grid-template-columns:1fr}
+    section{padding:56px 0}
+    .contact-box{padding:32px 22px}
+  }
+</style>
+<style>
+  /* ===== Stylish enhancements & hover effects ===== */
+
+  /* Accessible focus */
+  a:focus-visible,.btn:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+  /* Brand + nav underline animation */
+  .brand{transition:transform .2s ease}
+  .brand:hover{transform:translateY(-1px)}
+  nav.links a{position:relative}
+  nav.links a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--accent);border-radius:2px;transition:width .28s ease}
+  nav.links a:hover::after{width:100%}
+
+  /* Section headings get an accent underline */
+  section h2{position:relative;display:inline-block}
+  section h2::after{content:"";display:block;width:44px;height:3px;margin-top:12px;border-radius:2px;background:linear-gradient(90deg,var(--navy),var(--accent))}
+
+  /* Hero atmosphere */
+  .hero{position:relative;overflow:hidden}
+  .hero .wrap{position:relative;z-index:1}
+  .hero::before{content:"";position:absolute;top:-140px;right:-120px;width:420px;height:420px;border-radius:50%;
+    background:radial-gradient(circle,rgba(47,143,157,.16),transparent 68%);pointer-events:none;animation:float 9s ease-in-out infinite}
+  .hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+    background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:26px 26px;opacity:.55;
+    -webkit-mask-image:linear-gradient(to bottom,black,transparent 62%);mask-image:linear-gradient(to bottom,black,transparent 62%)}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(22px)}}
+
+  /* Buttons: shadow, lift, and a light sweep */
+  .btn{position:relative;overflow:hidden;isolation:isolate}
+  .btn::before{content:"";position:absolute;inset:0;z-index:-1;transform:translateX(-120%);transition:transform .55s ease;
+    background:linear-gradient(120deg,transparent,rgba(255,255,255,.28),transparent)}
+  .btn:hover::before{transform:translateX(120%)}
+  .btn-primary{box-shadow:0 8px 20px -10px rgba(31,56,100,.65)}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 30px -10px rgba(31,56,100,.75)}
+  .btn-ghost:hover{transform:translateY(-2px);box-shadow:0 14px 26px -14px rgba(31,56,100,.45)}
+
+  /* Social / contact links: animated underline */
+  .social a,.contact-links a{position:relative}
+  .social a::after,.contact-links a::after{content:"";position:absolute;left:0;bottom:-3px;height:1.5px;width:0;background:currentColor;transition:width .25s ease}
+  .social a:hover::after,.contact-links a:hover::after{width:100%}
+
+  /* Cards: lift, soft shadow, gradient top reveal */
+  .card{position:relative;overflow:hidden;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+  .card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;transform:scaleX(0);transform-origin:left;
+    transition:transform .35s ease;background:linear-gradient(90deg,var(--navy),var(--accent))}
+  .card:hover{transform:translateY(-6px);box-shadow:0 22px 46px -24px rgba(26,34,51,.4);border-color:transparent}
+  .card:hover::before{transform:scaleX(1)}
+
+  /* Highlight rows slide + accent the checkmark */
+  .highlight-list li{transition:transform .22s ease;border-radius:8px;padding:4px 8px;margin-left:-8px}
+  .highlight-list li:hover{transform:translateX(6px);background:var(--bg-soft)}
+  .check{transition:transform .22s ease,background .22s ease,color .22s ease}
+  .highlight-list li:hover .check{background:var(--accent);color:#fff;transform:scale(1.12)}
+
+  /* Experience timeline node + accent on hover */
+  .exp{transition:border-color .25s ease}
+  .exp::before{transition:transform .25s ease,box-shadow .25s ease}
+  .exp:hover{border-left-color:var(--accent)}
+  .exp:hover::before{transform:scale(1.25);box-shadow:0 0 0 5px var(--accent-soft),0 0 0 6px var(--line)}
+  .exp ul li{transition:color .2s ease}
+  .exp ul li:hover{color:var(--navy)}
+
+  /* Skill chips */
+  .chip{transition:transform .2s ease,background .2s ease,color .2s ease,border-color .2s ease,box-shadow .2s ease;cursor:default}
+  .chip:hover{background:var(--accent);color:#fff;border-color:var(--accent);transform:translateY(-2px);box-shadow:0 8px 16px -8px rgba(47,143,157,.85)}
+
+  /* Education rows */
+  .edu-item{transition:background .2s ease,padding .2s ease;border-radius:10px}
+  .edu-item:hover{background:var(--bg-soft);padding-left:14px;padding-right:14px}
+
+  /* Contact card: depth + subtle glow */
+  .contact-box{position:relative;overflow:hidden;box-shadow:0 28px 60px -32px rgba(31,56,100,.7)}
+  .contact-box::after{content:"";position:absolute;top:-80px;right:-80px;width:260px;height:260px;border-radius:50%;
+    background:radial-gradient(circle,rgba(47,143,157,.35),transparent 70%);pointer-events:none}
+  .contact-box h2::after{margin-left:auto;margin-right:auto;background:var(--accent)}
+  .contact-box > *{position:relative;z-index:1}
+
+  @media (prefers-reduced-motion:reduce){
+    .hero::before{animation:none}
+    .btn::before{display:none}
+    .card:hover,.btn:hover,.chip:hover,.highlight-list li:hover,.edu-item:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand">Harishbabu<span>.</span></a>
+    <nav class="links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top" style="border-top:0">
+  <div class="wrap">
+    <p class="eyebrow reveal">OpenText Exstream Developer &amp; Tester</p>
+    <h1 class="name reveal">Harishbabu Throvagunta</h1>
+    <p class="role reveal">Customer Communications Management (CCM) &nbsp;|&nbsp; AWS Migration &nbsp;|&nbsp; Java &amp; SQL</p>
+    <p class="pitch reveal">I test, validate, and analyze enterprise document composition templates on OpenText Exstream — delivering accurate, production-ready customer communications across PDF, AFP, and digital channels for the life insurance and annuities domain.</p>
+    <div class="cta-row reveal">
+      <a class="btn btn-primary" href="./resume.pdf" target="_blank" rel="noopener">View Résumé</a>
+      <a class="btn btn-ghost" href="#contact">Get in touch</a>
+    </div>
+    <div class="social reveal">
+      <a href="mailto:harishbabuthrovagunta30@gmail.com">✉ Email</a>
+      <a href="https://www.linkedin.com/in/harish-babu-throvagunta-b02b35251/" target="_blank" rel="noopener">in LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <p class="eyebrow reveal">About</p>
+    <h2 class="reveal">Summary</h2>
+    <p class="lead reveal" style="margin-top:14px">
+      OpenText Exstream Developer &amp; Tester at Cognizant Technology Solutions with hands-on experience in enterprise Customer Communications Management (CCM) for the life insurance and annuities domain. Skilled at testing, validating, and analyzing document composition templates for accurate, production-ready multi-channel output, with growing exposure to AWS-based document migration. Strong Java and SQL foundation, with a focus on output quality and pre-release defect prevention.
+    </p>
+
+    <ul class="highlight-list">
+      <li class="reveal"><span class="check">✓</span><span>Tested and validated <strong>100+ OpenText Exstream templates</strong> across PDF, AFP, and digital output channels.</span></li>
+      <li class="reveal"><span class="check">✓</span><span>Hands-on CCM experience in the insurance domain — policy documents and customer correspondence for Resolution Life US.</span></li>
+      <li class="reveal"><span class="check">✓</span><span>Contributing to enterprise document migration to AWS using Amazon S3 and AWS Step Functions.</span></li>
+      <li class="reveal"><span class="check">✓</span><span>Strong focus on defect prevention through functional, regression, and output-validation testing.</span></li>
+      <li class="reveal"><span class="check">✓</span><span>Java and SQL foundation applied across enterprise work, academic projects, and certifications.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <p class="eyebrow reveal">Experience</p>
+    <h2 class="reveal">Professional Experience</h2>
+    <div class="exp reveal">
+      <div class="top">
+        <h3>OpenText Exstream Developer &amp; Tester — Cognizant Technology Solutions</h3>
+        <span class="dates">June 2025 – Present</span>
+      </div>
+      <p class="client">Client: Resolution Life US — life insurance &amp; annuities</p>
+      <ul>
+        <li>Tested and validated 100+ OpenText Exstream customer communication templates through continuous functional, regression, and output-validation cycles, ensuring accurate, production-ready output across PDF, AFP, and digital channels.</li>
+        <li>Analyzed composed insurance documents — policy statements and customer correspondence — to identify formatting, data-mapping, and content-rule defects before release.</li>
+        <li>Validated template behavior against business and regulatory requirements, troubleshooting output discrepancies and tracking defects through to resolution.</li>
+        <li>Supported enterprise document migration to AWS, testing workflows built on Amazon S3 (secure storage) and AWS Step Functions (orchestration) for data integrity and completeness.</li>
+        <li>Collaborated with developers, QA, and business stakeholders in an Agile delivery model to triage issues, verify fixes, and meet release milestones for the Resolution Life US program.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <p class="eyebrow reveal">Capabilities</p>
+    <h2 class="reveal">Technical Skills</h2>
+    <div class="reveal">
+      <div class="skill-group"><h3>OpenText / CCM</h3><div class="chips">
+        <span class="chip">OpenText Exstream</span><span class="chip">Document Composition</span><span class="chip">Variable Data</span><span class="chip">Data Mapping</span><span class="chip">Unit Testing</span><span class="chip">PDF / AFP / Digital Output</span><span class="chip">Output Validation</span>
+      </div></div>
+      <div class="skill-group"><h3>AWS / Cloud Migration</h3><div class="chips">
+        <span class="chip">Amazon S3</span><span class="chip">AWS Step Functions</span><span class="chip">Document Migration Workflows</span>
+      </div></div>
+      <div class="skill-group"><h3>Programming</h3><div class="chips">
+        <span class="chip">Java</span><span class="chip">Python</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">SQL</span>
+      </div></div>
+      <div class="skill-group"><h3>Databases</h3><div class="chips">
+        <span class="chip">SQL Joins</span><span class="chip">Subqueries</span><span class="chip">Data Manipulation</span><span class="chip">Relational Design</span>
+      </div></div>
+      <div class="skill-group"><h3>Web</h3><div class="chips">
+        <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">AngularJS</span>
+      </div></div>
+      <div class="skill-group"><h3>Testing</h3><div class="chips">
+        <span class="chip">Functional</span><span class="chip">Regression</span><span class="chip">Unit</span><span class="chip">Output Validation</span>
+      </div></div>
+      <div class="skill-group"><h3>Methodologies &amp; Tools</h3><div class="chips">
+        <span class="chip">Agile</span><span class="chip">SDLC</span><span class="chip">MATLAB</span>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <p class="eyebrow reveal">Selected Work</p>
+    <h2 class="reveal">Projects</h2>
+    <div class="grid grid-2" style="margin-top:24px">
+      <div class="card proj reveal">
+        <h3>E-Learning Platform</h3>
+        <p class="when">April 2025 · AngularJS</p>
+        <ul>
+          <li>Built a responsive e-learning application using HTML, CSS, TypeScript, JavaScript, and AngularJS.</li>
+          <li>Designed and managed a relational SQL database for user data, course content, enrollments, quizzes, and progress tracking.</li>
+        </ul>
+      </div>
+      <div class="card proj reveal">
+        <h3>E-Commerce Sales Analysis System</h3>
+        <p class="when">November 2024 · SQL</p>
+        <ul>
+          <li>Developed and executed SQL queries for data retrieval and manipulation across an e-commerce dataset.</li>
+          <li>Optimized SQL queries to improve retrieval times and overall performance.</li>
+          <li>Used SQL joins (INNER, LEFT, RIGHT, FULL) to integrate data across multiple tables.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="wrap">
+    <p class="eyebrow reveal">Background</p>
+    <h2 class="reveal">Education</h2>
+    <div class="reveal" style="margin-top:18px">
+      <div class="edu-item">
+        <div><h3>B.E. — Computer Science and Engineering</h3><div class="meta">Sathyabama University · CGPA 8.05/10 · Coursework: Operating Systems, DBMS, Data Structures, Computer Networks</div></div>
+        <span class="yr">2021 – 2025</span>
+      </div>
+      <div class="edu-item">
+        <div><h3>Intermediate (12th) — MPC</h3><div class="meta">Sri Nagarjuna Junior College · CGPA 9.0/10</div></div>
+        <span class="yr">2019 – 2021</span>
+      </div>
+      <div class="edu-item">
+        <div><h3>Secondary School Certificate (10th)</h3><div class="meta">Sri Chaitanya High School · CGPA 9.5/10</div></div>
+        <span class="yr">2018 – 2019</span>
+      </div>
+    </div>
+
+    <p class="eyebrow reveal" style="margin-top:46px">Credentials</p>
+    <h2 class="reveal">Certifications</h2>
+    <div class="grid grid-2 reveal" style="margin-top:18px">
+      <div class="card"><h3 style="font-size:15px;color:var(--navy)">OpenText Communications (Exstream)</h3><p style="color:var(--muted);font-size:14px;margin-top:6px">Document composition and customer communications management.</p></div>
+      <div class="card"><h3 style="font-size:15px;color:var(--navy)">Generative AI for Data Engineering &amp; Data Professionals</h3><p style="color:var(--muted);font-size:14px;margin-top:6px">Henry Habib · The Intelligent Worker.</p></div>
+      <div class="card"><h3 style="font-size:15px;color:var(--navy)">GenAI &amp; AI Agents for QA Automation | Copilot &amp; Claude Code</h3><p style="color:var(--muted);font-size:14px;margin-top:6px">Rahul Shetty Academy.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <h2>Let's work together</h2>
+      <p>Open to OpenText Exstream and CCM roles. The fastest way to reach me is email — I'll get back to you quickly.</p>
+      <a class="btn btn-primary" href="mailto:harishbabuthrovagunta30@gmail.com">Email me</a>
+      <div class="contact-links">
+        <a href="mailto:harishbabuthrovagunta30@gmail.com">harishbabuthrovagunta30@gmail.com</a>
+        <a href="https://www.linkedin.com/in/harish-babu-throvagunta-b02b35251/" target="_blank" rel="noopener">LinkedIn</a>
+        <!-- Remove the line below if you prefer not to list your phone publicly -->
+        <a href="tel:+919390580348">+91 93905 80348</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © <span id="year"></span> Harishbabu Throvagunta · Built as a static site
+</footer>
+
+<script>
+  // year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // mobile nav
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){ links.classList.toggle('open'); });
+  links.addEventListener('click', function(e){ if(e.target.tagName==='A') links.classList.remove('open'); });
+
+  // scroll reveal
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target);} });
+  }, {threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+</script>
+</body>
+</html>
